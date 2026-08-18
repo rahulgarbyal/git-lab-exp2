@@ -1,2 +1,5 @@
 hi , i am rahul
 sap id 590022432
+
+course - btech cse 2nd year
+spec - devops
